@@ -10,3 +10,5 @@ precheck_*
 waiter_*
 submit_*.py
 evidence/solution_*
+evidence/submit_*.py
+*.precheck_bak_*.docx
