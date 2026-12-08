@@ -1,0 +1,26 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- <venv>\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <repo-root>
+configfile: pytest.ini
+collecting ... collected 17 items
+
+tests/test_ac1_second_published_rejected.py::test_ac1_second_published_rule_set_rejected_by_database PASSED [  5%]
+tests/test_ac1_second_published_rejected.py::test_ac1_other_sites_and_drafts_are_not_blocked PASSED [ 11%]
+tests/test_ac2_published_immutable.py::test_ac2_update_published_rule_set_intercepted PASSED [ 17%]
+tests/test_ac2_published_immutable.py::test_ac2_delete_published_rule_set_intercepted PASSED [ 23%]
+tests/test_ac2_published_immutable.py::test_ac2_archived_rule_set_is_immutable_too PASSED [ 29%]
+tests/test_ac2_published_immutable.py::test_ac2_soft_delete_of_published_rule_set_is_intercepted_too PASSED [ 35%]
+tests/test_ac2_published_immutable.py::test_ac2_line_items_of_published_set_are_locked PASSED [ 41%]
+tests/test_ac2_published_immutable.py::test_ac2_draft_rows_remain_writable PASSED [ 47%]
+tests/test_ac2_published_immutable.py::test_ac2_items_of_draft_set_remain_writable_but_published_sibling_locked PASSED [ 52%]
+tests/test_ac3_get_active_rule_set.py::test_ac3_returns_version_effective_on_specified_date PASSED [ 58%]
+tests/test_ac3_get_active_rule_set.py::test_ac3_published_version_not_active_before_its_effective_from PASSED [ 64%]
+tests/test_ac3_get_active_rule_set.py::test_ac3_sites_are_isolated PASSED [ 70%]
+tests/test_ac3_get_active_rule_set.py::test_ac3_empty_site_returns_none PASSED [ 76%]
+tests/test_ac3_get_active_rule_set.py::test_ac3_archived_version_cannot_even_be_soft_deleted PASSED [ 82%]
+tests/test_get_rule_set.py::test_get_rule_set_returns_rule_set_and_all_detail_lists PASSED [ 88%]
+tests/test_get_rule_set.py::test_get_rule_set_unknown_id_returns_none PASSED [ 94%]
+tests/test_get_rule_set.py::test_get_rule_set_excludes_soft_deleted_rows PASSED [100%]
+
+============================= 17 passed in 21.94s =============================

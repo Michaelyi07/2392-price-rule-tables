@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.log
+# local delivery-submission working files (never published)
+solution_text.txt
+delivery_brief.md
+precheck_*
+waiter_*
+submit_*.py
+evidence/solution_*
